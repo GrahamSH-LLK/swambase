@@ -17,7 +17,7 @@
     "@vueuse/nuxt": "^14.1.0",
     "@vueuse/router": "^14.1.0",
     "date-fns": "^4.1.0",
-    "drizzle-orm": "^0.45.1",
+    "drizzle-orm": "^0.45.2",
     "echarts": "^6.0.0",
     "mdb-reader": "^3.0.0",
     "nuxt": "^4.2.2",
